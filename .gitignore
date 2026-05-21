@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Large datasets and generated ML artifacts
+raw_datasets/
+dataset/split_dataset/
+dataset/runs/
+dataset/labes/uec_*.txt
+runs/
+vector_index/
+error_cases/
+
+*.pt
+*.pth
+*.onnx
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.bin
+
+# Generated reports
+classification_report.txt
+confusion_matrix_hires.png
+eval_summary.json
+val_batch*_*.jpg
+tests/debug_outputs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

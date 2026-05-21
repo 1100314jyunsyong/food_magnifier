@@ -1,0 +1,33 @@
+﻿# YOLO training configuration
+model: yolov8x.pt
+data: dataset/food_dataset.yaml
+epochs: 200
+imgsz: 640
+
+# Training hardware parameters; tune these for your machine.
+batch: 64                
+device: '0,1,2,3'        
+workers: 8
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01                
+weight_decay: 0.0005
+warmup_epochs: 3
+warmup_momentum: 0.8
+patience: 30
+save_period: 10
+amp: true
+label_smoothing: 0.1
+seed: 42                 
+deterministic: true      
+
+# --- ?? TL04 閬?????撘瑞???(Data Augmentation) ---
+mosaic: 1.0        # 4 ??伐???撠擃儘霅?
+mixup: 0.15        # 瘛瑕??拙撐??憓?瘜??賢?
+hsv_h: 0.015       # ?脩?曉?
+hsv_s: 0.7         # 憌賢?摨行??
+hsv_v: 0.4         # 鈭桀漲?曉?
+translate: 0.1     # 撟喟宏
+scale: 0.5         # 蝮格
+fliplr: 0.5        # 瘞游像蝧餉?
+erasing: 0.4       # ?冽??格?
